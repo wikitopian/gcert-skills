@@ -1,0 +1,15 @@
+{
+  "name": "@wikitopian/gcert-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zero-RAG, app-agnostic Deep Skills for Google Cloud Professional Cloud Architect (gcert-pca) and Professional Agentic Architect (gcert-agentic) certification preparation.",
+  "type": "module",
+  "scripts": {
+    "notices": ".venv/bin/python -m tools.license_gate --write-notices",
+    "verify:py": ".venv/bin/python -m unittest discover -s tools/tests -p 'test_*.py'",
+    "verify:node": "node --test tools/*.test.mjs",
+    "verify:skills": "node tools/verify-skills.mjs",
+    "verify": "npm run verify:py && npm run verify:node && npm run verify:skills",
+    "test": "npm run verify"
+  }
+}

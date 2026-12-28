@@ -1,0 +1,12 @@
+[project]
+name = "gcert-skills-tools"
+version = "0.1.0"
+description = "Fail-closed CC-BY-4.0 / Apache-2.0 ingestion, SVG-to-EXIF-WebP diagram, and Deep Skill build tools for gcert-skills."
+requires-python = ">=3.12"
+license = { file = "LICENSE-CODE" }
+dependencies = [
+  "beautifulsoup4>=4.12",
+  "markdownify>=0.13",
+  "pillow>=11.0",
+  "pymupdf>=1.24",
+]
