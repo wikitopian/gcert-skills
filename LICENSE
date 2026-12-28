@@ -1,0 +1,26 @@
+Dual License Notice — gcert-skills
+Copyright (c) 2026 Matthew Parrott / PossumTech Laboratories, LLC
+
+This repository is dual-licensed so its code, tooling, and hands-on lab
+harnesses remain compatible with upstream Apache-2.0 projects while its prose,
+diagrams, and certification study materials remain freely shareable and
+adaptable under Creative Commons Attribution 4.0:
+
+1. Code, Scripts, Verification Tooling, and Lab Harnesses — Apache-2.0
+   All build and ingestion scripts, verification tooling, source code listings,
+   configuration templates, and hands-on lab harnesses are licensed under the
+   Apache License, Version 2.0. See `LICENSE-CODE` for the full legal text.
+
+2. Prose, Diagrams, Reference Chapters, and Assessment Decks — CC-BY-4.0
+   All skill prose, decision matrices, architecture diagrams, adapted reference
+   chapters, and assessment decks are licensed under the Creative Commons
+   Attribution 4.0 International License. See `LICENSE-PROSE` for the full
+   legal text.
+
+Where materials in this repository adapt or incorporate upstream works licensed
+under Apache-2.0 or CC-BY-4.0, their respective upstream copyright, attribution,
+and NOTICE disclosures remain governed by and preserved under those licenses.
+
+Contributions submitted to this repository are licensed by their authors under
+the applicable license above (`Apache-2.0` for code/tooling and `CC-BY-4.0` for
+prose/diagrams).

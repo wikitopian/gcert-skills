@@ -1,0 +1,9 @@
+cache/
+.venv/
+node_modules/
+.env
+.env.*
+!.env.example
+*.pyc
+__pycache__/
+.DS_Store
