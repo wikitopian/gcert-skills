@@ -212,13 +212,23 @@ def convert_cc_by_4_html_to_gfm(
             img.decompose()
 
     # Absolutize relative links against `canonical_url` so zero broken relative links enter the skill.
-    for anchor in root.find_all("a", href=True):
+    for anchor in list(root.find_all("a", href=True)):
         href = str(anchor["href"]).strip()
         if not href or href.startswith("#") or href.startswith("mailto:"):
+            continue
+        if href.lower().startswith(("javascript:", "data:", "vbscript:", "tel:")):
+            anchor.unwrap()
             continue
         anchor["href"] = urllib.parse.urljoin(canonical_url, href)
 
     body_md = _GfmConverter(heading_style="ATX", bullets="-").convert_soup(root)
+    # Catch unrendered raw root-relative Markdown links `[label](/path)` left in upstream devsite prose.
+    origin_base = "{0.scheme}://{0.netloc}".format(urllib.parse.urlsplit(canonical_url))
+    body_md = re.sub(
+        r"(\[[^\]]+\]\()(/[A-Za-z0-9._~:/?#\[\]@!$&'*+,;=%-]+)(\))",
+        lambda m: f"{m.group(1)}{origin_base}{m.group(2)}{m.group(3)}",
+        body_md,
+    )
     body_md = normalize_gfm_whitespace(body_md)
 
     if not body_md.startswith("# "):
