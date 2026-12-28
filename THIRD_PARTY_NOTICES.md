@@ -52,6 +52,16 @@ Where reference chapters adapt pages from `https://docs.cloud.google.com/**`, ea
 | `pca-slo-monitoring` | `gcert-pca` | [Service Monitoring, SLIs, SLOs & Error Budget Alerting](https://docs.cloud.google.com/stackdriver/docs/solutions/slo-monitoring) | `CC-BY-4.0` | `Apache-2.0` |
 | `pca-cloud-deploy-progressive` | `gcert-pca` | [Cloud Deploy Managed Continuous Delivery Pipelines](https://docs.cloud.google.com/deploy/docs/overview) | `CC-BY-4.0` | `Apache-2.0` |
 | `pca-infrastructure-manager-iac` | `gcert-pca` | [Infrastructure Manager Managed Terraform Provisioning](https://docs.cloud.google.com/infrastructure-manager/docs/overview) | `CC-BY-4.0` | `Apache-2.0` |
+| `agentic-vertex-search-docs` | `gcert-agentic` | [Vertex AI Search & Agent Builder Enterprise Grounding](https://docs.cloud.google.com/generative-ai-app-builder/docs) | `CC-BY-4.0` | `Apache-2.0` |
+| `agentic-gke-sandbox-pods` | `gcert-agentic` | [GKE Sandbox (gVisor) Workload Isolation for Untrusted Code](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/sandbox-pods) | `CC-BY-4.0` | `Apache-2.0` |
+| `agentic-cloud-run-jobs` | `gcert-agentic` | [Cloud Run Jobs for Ephemeral Containerized Task Execution](https://docs.cloud.google.com/run/docs/create-jobs) | `CC-BY-4.0` | `Apache-2.0` |
+| `agentic-rag-engine-overview` | `gcert-agentic` | [Vertex AI RAG Engine Architecture & Corpus Orchestration](https://docs.cloud.google.com/gemini/platform/build/rag-engine/rag-overview) | `CC-BY-4.0` | `Apache-2.0` |
+| `agentic-vector-search-overview` | `gcert-agentic` | [Vertex AI Vector Search Hybrid Dense & Sparse Retrieval](https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/vector-search/overview) | `CC-BY-4.0` | `Apache-2.0` |
+| `agentic-genai-evaluation` | `gcert-agentic` | [Vertex AI Gen AI Evaluation Service & Adaptive Rubric Autoraters](https://docs.cloud.google.com/gemini/platform/models/evaluation) | `CC-BY-4.0` | `Apache-2.0` |
+| `agentic-agent-engine-scale` | `gcert-agentic` | [Scaling & Operating Agents on Vertex AI Agent Runtime](https://docs.cloud.google.com/gemini/platform/scale) | `CC-BY-4.0` | `Apache-2.0` |
+| `agentic-cloud-trace-overview` | `gcert-agentic` | [Cloud Trace Distributed Tracing for Latency & Loop Triage](https://docs.cloud.google.com/trace/docs/overview) | `CC-BY-4.0` | `Apache-2.0` |
+| `agentic-model-armor-overview` | `gcert-agentic` | [Model Armor Prompt-Injection, Jailbreak & Output Screening](https://docs.cloud.google.com/model-armor/overview) | `CC-BY-4.0` | `Apache-2.0` |
+| `agentic-sensitive-data-protection` | `gcert-agentic` | [Sensitive Data Protection (SDP) Discovery, Redaction & Tokenization](https://docs.cloud.google.com/sensitive-data-protection/docs) | `CC-BY-4.0` | `Apache-2.0` |
 
 ---
 
