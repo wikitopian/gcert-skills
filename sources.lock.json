@@ -1,6 +1,7 @@
 {
   "schemaVersion": 1,
   "publishedSkills": [
+    "gcert-agentic",
     "gcert-pca"
   ],
   "gitSources": [
@@ -263,6 +264,96 @@
       "skill": "gcert-pca",
       "title": "Infrastructure Manager Managed Terraform Provisioning",
       "url": "https://docs.cloud.google.com/infrastructure-manager/docs/overview",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "agentic-vertex-search-docs",
+      "skill": "gcert-agentic",
+      "title": "Vertex AI Search & Agent Builder Enterprise Grounding",
+      "url": "https://docs.cloud.google.com/generative-ai-app-builder/docs",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "agentic-gke-sandbox-pods",
+      "skill": "gcert-agentic",
+      "title": "GKE Sandbox (gVisor) Workload Isolation for Untrusted Code",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/sandbox-pods",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "agentic-cloud-run-jobs",
+      "skill": "gcert-agentic",
+      "title": "Cloud Run Jobs for Ephemeral Containerized Task Execution",
+      "url": "https://docs.cloud.google.com/run/docs/create-jobs",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "agentic-rag-engine-overview",
+      "skill": "gcert-agentic",
+      "title": "Vertex AI RAG Engine Architecture & Corpus Orchestration",
+      "url": "https://docs.cloud.google.com/gemini/platform/build/rag-engine/rag-overview",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "agentic-vector-search-overview",
+      "skill": "gcert-agentic",
+      "title": "Vertex AI Vector Search Hybrid Dense & Sparse Retrieval",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/vector-search/overview",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "agentic-genai-evaluation",
+      "skill": "gcert-agentic",
+      "title": "Vertex AI Gen AI Evaluation Service & Adaptive Rubric Autoraters",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/evaluation",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "agentic-agent-engine-scale",
+      "skill": "gcert-agentic",
+      "title": "Scaling & Operating Agents on Vertex AI Agent Runtime",
+      "url": "https://docs.cloud.google.com/gemini/platform/scale",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "agentic-cloud-trace-overview",
+      "skill": "gcert-agentic",
+      "title": "Cloud Trace Distributed Tracing for Latency & Loop Triage",
+      "url": "https://docs.cloud.google.com/trace/docs/overview",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "agentic-model-armor-overview",
+      "skill": "gcert-agentic",
+      "title": "Model Armor Prompt-Injection, Jailbreak & Output Screening",
+      "url": "https://docs.cloud.google.com/model-armor/overview",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "agentic-sensitive-data-protection",
+      "skill": "gcert-agentic",
+      "title": "Sensitive Data Protection (SDP) Discovery, Redaction & Tokenization",
+      "url": "https://docs.cloud.google.com/sensitive-data-protection/docs",
       "proseLicense": "CC-BY-4.0",
       "codeLicense": "Apache-2.0",
       "copyrightHolder": "Google LLC"
