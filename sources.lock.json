@@ -1,6 +1,8 @@
 {
   "schemaVersion": 1,
-  "publishedSkills": [],
+  "publishedSkills": [
+    "gcert-pca"
+  ],
   "gitSources": [
     {
       "id": "google-adk-docs",
@@ -57,5 +59,213 @@
       "purpose": "Model Context Protocol (MCP) specification, Streamable HTTP and stdio transports, capabilities, and OAuth 2.1 authorization"
     }
   ],
-  "docSources": []
+  "docSources": [
+    {
+      "id": "pca-well-architected-framework",
+      "skill": "gcert-pca",
+      "title": "Google Cloud Well-Architected Framework",
+      "url": "https://docs.cloud.google.com/architecture/framework",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-disaster-recovery-planning",
+      "skill": "gcert-pca",
+      "title": "Disaster Recovery Scenarios and Planning Guide",
+      "url": "https://docs.cloud.google.com/architecture/dr-scenarios-planning-guide",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-migration-foundation",
+      "skill": "gcert-pca",
+      "title": "Migrate to Google Cloud: Getting Started & Foundations",
+      "url": "https://docs.cloud.google.com/architecture/migration-to-gcp-getting-started",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-compute-engine-instances",
+      "skill": "gcert-pca",
+      "title": "Compute Engine Virtual Machines and Instance Groups",
+      "url": "https://docs.cloud.google.com/compute/docs/instances",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-gke-cluster-architecture",
+      "skill": "gcert-pca",
+      "title": "Google Kubernetes Engine (GKE) Cluster Architecture & Autopilot",
+      "url": "https://docs.cloud.google.com/kubernetes-engine/docs/concepts/cluster-architecture",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-cloud-run-architecture",
+      "skill": "gcert-pca",
+      "title": "Cloud Run Serverless Containers & Jobs Overview",
+      "url": "https://docs.cloud.google.com/run/docs/overview/what-is-cloud-run",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-shared-vpc",
+      "skill": "gcert-pca",
+      "title": "Shared VPC Host and Service Project Architecture",
+      "url": "https://docs.cloud.google.com/vpc/docs/shared-vpc",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-private-service-connect",
+      "skill": "gcert-pca",
+      "title": "Private Service Connect (PSC) Endpoints, Backends & Service Attachments",
+      "url": "https://docs.cloud.google.com/vpc/docs/private-service-connect",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-cloud-interconnect-hybrid",
+      "skill": "gcert-pca",
+      "title": "Cloud Interconnect & Hybrid Network Connectivity",
+      "url": "https://docs.cloud.google.com/network-connectivity/docs/interconnect/concepts/overview",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-choosing-load-balancer",
+      "skill": "gcert-pca",
+      "title": "Choosing a Cloud Load Balancer (Global vs. Regional, L7 vs. L4)",
+      "url": "https://docs.cloud.google.com/load-balancing/docs/choosing-load-balancer",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-cloud-storage-classes",
+      "skill": "gcert-pca",
+      "title": "Cloud Storage Classes, Autoclass & Object Lifecycle Management",
+      "url": "https://docs.cloud.google.com/storage/docs/storage-classes",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-cloud-spanner-architecture",
+      "skill": "gcert-pca",
+      "title": "Cloud Spanner Instances, Replication & External Consistency",
+      "url": "https://docs.cloud.google.com/spanner/docs/instances",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-alloydb-overview",
+      "skill": "gcert-pca",
+      "title": "AlloyDB for PostgreSQL Architecture & HTAP Performance",
+      "url": "https://docs.cloud.google.com/alloydb/docs/overview",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-bigtable-overview",
+      "skill": "gcert-pca",
+      "title": "Cloud Bigtable Wide-Column Architecture & Schema Design",
+      "url": "https://docs.cloud.google.com/bigtable/docs/overview",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-bigquery-architecture",
+      "skill": "gcert-pca",
+      "title": "BigQuery Enterprise Data Warehouse & Lakehouse Introduction",
+      "url": "https://docs.cloud.google.com/bigquery/docs/introduction",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-pubsub-event-ingestion",
+      "skill": "gcert-pca",
+      "title": "Pub/Sub Global Messaging & Event-Driven Ingestion",
+      "url": "https://docs.cloud.google.com/pubsub/docs/overview",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-resource-hierarchy",
+      "skill": "gcert-pca",
+      "title": "Google Cloud Resource Hierarchy (Organizations, Folders & Projects)",
+      "url": "https://docs.cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-iam-overview",
+      "skill": "gcert-pca",
+      "title": "IAM Allow, Deny Policies & Principal Access Control",
+      "url": "https://docs.cloud.google.com/iam/docs/overview",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-vpc-service-controls",
+      "skill": "gcert-pca",
+      "title": "VPC Service Controls Perimeters, Bridges & Ingress/Egress Rules",
+      "url": "https://docs.cloud.google.com/vpc-service-controls/docs/overview",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-cloud-kms-encryption",
+      "skill": "gcert-pca",
+      "title": "Cloud Key Management Service (CMEK, Cloud HSM & Cloud EKM)",
+      "url": "https://docs.cloud.google.com/kms/docs/resource-hierarchy",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-slo-monitoring",
+      "skill": "gcert-pca",
+      "title": "Service Monitoring, SLIs, SLOs & Error Budget Alerting",
+      "url": "https://docs.cloud.google.com/stackdriver/docs/solutions/slo-monitoring",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-cloud-deploy-progressive",
+      "skill": "gcert-pca",
+      "title": "Cloud Deploy Managed Continuous Delivery Pipelines",
+      "url": "https://docs.cloud.google.com/deploy/docs/overview",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    },
+    {
+      "id": "pca-infrastructure-manager-iac",
+      "skill": "gcert-pca",
+      "title": "Infrastructure Manager Managed Terraform Provisioning",
+      "url": "https://docs.cloud.google.com/infrastructure-manager/docs/overview",
+      "proseLicense": "CC-BY-4.0",
+      "codeLicense": "Apache-2.0",
+      "copyrightHolder": "Google LLC"
+    }
+  ]
 }

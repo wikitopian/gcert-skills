@@ -384,7 +384,7 @@ export async function verifyRepository({
           if (m[0].startsWith("![")) docImageHrefs.push(m[1].trim());
         }
         const docMetas = [];
-        for (const cm of rawContent.matchAll(metaCommentRegex)) {
+        for (const cm of stripped.matchAll(metaCommentRegex)) {
           const parsedMeta = JSON.parse(cm[1]);
           docMetas.push(parsedMeta);
           checkedMeta += 1;

@@ -27,7 +27,31 @@ Where reference chapters adapt pages from `https://docs.cloud.google.com/**`, ea
 
 > Except as otherwise noted, the content of this page is licensed under the [Creative Commons Attribution 4.0 License](https://creativecommons.org/licenses/by/4.0/), and code samples are licensed under the [Apache 2.0 License](https://www.apache.org/licenses/LICENSE-2.0).
 
-*Individual `docs.cloud.google.com` page entries are appended here and in per-chapter `## Attribution & Provenance` footers as skill corpora are built.*
+| Source ID | Target Skill | Upstream Documentation Page | Prose License | Code License |
+| :--- | :--- | :--- | :--- | :--- |
+| `pca-well-architected-framework` | `gcert-pca` | [Google Cloud Well-Architected Framework](https://docs.cloud.google.com/architecture/framework) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-disaster-recovery-planning` | `gcert-pca` | [Disaster Recovery Scenarios and Planning Guide](https://docs.cloud.google.com/architecture/dr-scenarios-planning-guide) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-migration-foundation` | `gcert-pca` | [Migrate to Google Cloud: Getting Started & Foundations](https://docs.cloud.google.com/architecture/migration-to-gcp-getting-started) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-compute-engine-instances` | `gcert-pca` | [Compute Engine Virtual Machines and Instance Groups](https://docs.cloud.google.com/compute/docs/instances) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-gke-cluster-architecture` | `gcert-pca` | [Google Kubernetes Engine (GKE) Cluster Architecture & Autopilot](https://docs.cloud.google.com/kubernetes-engine/docs/concepts/cluster-architecture) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-cloud-run-architecture` | `gcert-pca` | [Cloud Run Serverless Containers & Jobs Overview](https://docs.cloud.google.com/run/docs/overview/what-is-cloud-run) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-shared-vpc` | `gcert-pca` | [Shared VPC Host and Service Project Architecture](https://docs.cloud.google.com/vpc/docs/shared-vpc) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-private-service-connect` | `gcert-pca` | [Private Service Connect (PSC) Endpoints, Backends & Service Attachments](https://docs.cloud.google.com/vpc/docs/private-service-connect) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-cloud-interconnect-hybrid` | `gcert-pca` | [Cloud Interconnect & Hybrid Network Connectivity](https://docs.cloud.google.com/network-connectivity/docs/interconnect/concepts/overview) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-choosing-load-balancer` | `gcert-pca` | [Choosing a Cloud Load Balancer (Global vs. Regional, L7 vs. L4)](https://docs.cloud.google.com/load-balancing/docs/choosing-load-balancer) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-cloud-storage-classes` | `gcert-pca` | [Cloud Storage Classes, Autoclass & Object Lifecycle Management](https://docs.cloud.google.com/storage/docs/storage-classes) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-cloud-spanner-architecture` | `gcert-pca` | [Cloud Spanner Instances, Replication & External Consistency](https://docs.cloud.google.com/spanner/docs/instances) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-alloydb-overview` | `gcert-pca` | [AlloyDB for PostgreSQL Architecture & HTAP Performance](https://docs.cloud.google.com/alloydb/docs/overview) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-bigtable-overview` | `gcert-pca` | [Cloud Bigtable Wide-Column Architecture & Schema Design](https://docs.cloud.google.com/bigtable/docs/overview) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-bigquery-architecture` | `gcert-pca` | [BigQuery Enterprise Data Warehouse & Lakehouse Introduction](https://docs.cloud.google.com/bigquery/docs/introduction) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-pubsub-event-ingestion` | `gcert-pca` | [Pub/Sub Global Messaging & Event-Driven Ingestion](https://docs.cloud.google.com/pubsub/docs/overview) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-resource-hierarchy` | `gcert-pca` | [Google Cloud Resource Hierarchy (Organizations, Folders & Projects)](https://docs.cloud.google.com/resource-manager/docs/cloud-platform-resource-hierarchy) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-iam-overview` | `gcert-pca` | [IAM Allow, Deny Policies & Principal Access Control](https://docs.cloud.google.com/iam/docs/overview) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-vpc-service-controls` | `gcert-pca` | [VPC Service Controls Perimeters, Bridges & Ingress/Egress Rules](https://docs.cloud.google.com/vpc-service-controls/docs/overview) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-cloud-kms-encryption` | `gcert-pca` | [Cloud Key Management Service (CMEK, Cloud HSM & Cloud EKM)](https://docs.cloud.google.com/kms/docs/resource-hierarchy) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-slo-monitoring` | `gcert-pca` | [Service Monitoring, SLIs, SLOs & Error Budget Alerting](https://docs.cloud.google.com/stackdriver/docs/solutions/slo-monitoring) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-cloud-deploy-progressive` | `gcert-pca` | [Cloud Deploy Managed Continuous Delivery Pipelines](https://docs.cloud.google.com/deploy/docs/overview) | `CC-BY-4.0` | `Apache-2.0` |
+| `pca-infrastructure-manager-iac` | `gcert-pca` | [Infrastructure Manager Managed Terraform Provisioning](https://docs.cloud.google.com/infrastructure-manager/docs/overview) | `CC-BY-4.0` | `Apache-2.0` |
 
 ---
 
